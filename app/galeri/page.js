@@ -4,7 +4,7 @@ import GalleryGrid from "@/components/GalleryGrid";
 export const metadata = {
   title: "Galeri",
   description:
-    "Elektrostatik toz boya, fırın boya ve metal imalat üretimimizden görseller. Boyanmış profiller, uygulama ve dekoratif çalışmalar.",
+    "AHS Metal üretiminden görseller: kaynaklı imalat, dekoratif panolar, elektrostatik toz boya uygulamaları ve boyanmış profiller.",
 };
 
 export default function Galeri() {

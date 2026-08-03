@@ -37,19 +37,19 @@ function Hero() {
       <div className="container-x relative z-10 pb-16 pt-32 sm:pb-24">
         <div className="max-w-3xl">
           <Reveal>
-            <p className="eyebrow">Elektrostatik Toz Boya · {site.city}</p>
+            <p className="eyebrow">{site.tagline} · {site.city}</p>
           </Reveal>
           <Reveal delay={80}>
             <h1 className="display mt-5 text-[clamp(2.6rem,8vw,5.6rem)] text-chalk">
-              Ham metale
+              Metal imalattan
               <br />
-              <span className="text-spark">kusursuz</span> bir yüzey.
+              <span className="text-spark">kusursuz</span> yüzeye.
             </h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-              Elektrostatik toz boya, statik boya, fırın boya ve ahşap desen transferinde;
-              korozyona dayanıklı, çevre dostu ve uzun ömürlü metal yüzey kaplama.
+              Kaynaklı metal imalat, lazer kesim dekoratif panolar ve elektrostatik toz boya —
+              tasarımdan teslimata, tek çatı altında.
             </p>
           </Reveal>
           <Reveal delay={240}>
@@ -100,7 +100,7 @@ function ServicesPreview() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="display mt-4 text-[clamp(2rem,5vw,3.2rem)]">
-              Uçtan uca yüzey kaplama
+              İmalattan kaplamaya
             </h2>
           </Reveal>
         </div>
@@ -149,8 +149,9 @@ function Transformation() {
           </Reveal>
           <Reveal delay={140}>
             <p className="mt-5 text-sm leading-relaxed text-muted sm:text-base">
-              Çelik önce hazırlanır, ardından elektrostatik toz boya ile kaplanır ve fırında kürlenir.
-              Sonuç: metalle bütünleşmiş, çizilmeye ve korozyona dayanıklı bir yüzey.
+              Metali kendi atölyemizde üretir, kendi tesisimizde kaplarız. Çelik önce imal edilir,
+              yüzeyi hazırlanır, elektrostatik toz boya ile kaplanır ve fırında kürlenir. Sonuç:
+              metalle bütünleşmiş, çizilmeye ve korozyona dayanıklı bir yüzey.
             </p>
           </Reveal>
         </div>
@@ -194,10 +195,10 @@ function Transformation() {
 /* ---------------- PROCESS / WHY ---------------- */
 function Process() {
   const items = [
+    { t: "İmalat & Kesim", d: "Kaynaklı çelik imalat veya lazer kesim ile parçanın projeye özel üretimi." },
     { t: "Yüzey Hazırlama", d: "Yağ, pas ve kirden arındırma; boyanın mükemmel yapışması için kimyasal ön işlem." },
     { t: "Elektrostatik Kaplama", d: "Topraklanmış parçaya elektrostatik yüklü toz boyanın homojen uygulanması." },
-    { t: "Fırında Kürleme", d: "Kontrollü sıcaklıkta reçinelerin eriyip metalle bütünleşmesi." },
-    { t: "Kalite Kontrol", d: "Renk, kalınlık ve yüzey kontrolünün ardından sevkiyata hazır teslim." },
+    { t: "Fırın & Kalite Kontrol", d: "Kontrollü kürlemenin ardından renk, kalınlık ve yüzey kontrolü; sevkiyata hazır teslim." },
   ];
   return (
     <section className="container-x py-24 sm:py-32">

@@ -8,7 +8,7 @@ import { services, waLink } from "@/lib/site";
 export const metadata = {
   title: "Hizmetler",
   description:
-    "Elektrostatik toz boya, statik toz boya, fırın boya ve ahşap desen transfer uygulamaları. Metal yüzeyler için uçtan uca kaplama hizmetleri.",
+    "Metal imalat, dekoratif pano & lazer kesim, elektrostatik toz boya ve fırın boya. AHS Metal ile uçtan uca üretim ve kaplama hizmetleri.",
 };
 
 export default function Hizmetler() {
@@ -16,8 +16,8 @@ export default function Hizmetler() {
     <>
       <PageHero
         eyebrow="Hizmetler"
-        title="Yüzey kaplama çözümleri"
-        subtitle="Metal yüzeylerin korunması ve estetik kazanması için uçtan uca toz boya ve kaplama hizmetleri sunuyoruz."
+        title="Üretim & kaplama çözümleri"
+        subtitle="Kaynaklı metal imalattan dekoratif panolara, elektrostatik toz boyadan fırın boyaya kadar; ihtiyacınız olan tüm süreci tek çatı altında sunuyoruz."
       />
 
       <section className="container-x py-20 sm:py-28">

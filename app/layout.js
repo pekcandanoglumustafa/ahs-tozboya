@@ -33,19 +33,21 @@ export const metadata = {
     template: `%s · ${site.name}`,
   },
   description:
-    "Elektrostatik toz boya, statik toz boya, fırın boya ve ahşap desen transfer uygulamaları. Korozyona dayanıklı, çevre dostu ve uzun ömürlü metal yüzey kaplama çözümleri.",
+    "AHS Metal — kaynaklı metal imalat, lazer kesim dekoratif panolar ve elektrostatik toz boya. Tasarımdan teslimata, korozyona dayanıklı ve uzun ömürlü metal çözümleri.",
   keywords: [
+    "metal imalat",
+    "dekoratif pano",
+    "lazer kesim",
     "elektrostatik toz boya",
     "statik toz boya",
     "fırın boya",
-    "ahşap desen transfer",
-    "metal boyama",
+    "çelik konstrüksiyon",
     site.city,
   ],
   openGraph: {
     title: `${site.name} · ${site.tagline}`,
     description:
-      "Metal yüzeyler için dayanıklı, kusursuz elektrostatik toz boya çözümleri.",
+      "Kaynaklı metal imalat, dekoratif panolar ve elektrostatik toz boya — tek çatı altında.",
     type: "website",
     locale: "tr_TR",
   },

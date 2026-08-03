@@ -7,7 +7,7 @@ import { site, waLink } from "@/lib/site";
 export const metadata = {
   title: "Hakkımızda",
   description:
-    "Elektrostatik toz boya alanında deneyimli kadro, teknik altyapı ve titiz kalite kontrol. Firmamızı ve çalışma anlayışımızı tanıyın.",
+    "AHS Metal — kaynaklı metal imalat, dekoratif pano ve elektrostatik toz boya. Deneyimli kadro, teknik altyapı ve titiz kalite kontrol.",
 };
 
 export default function Hakkimizda() {
@@ -16,7 +16,7 @@ export default function Hakkimizda() {
       <PageHero
         eyebrow="Hakkımızda"
         title={site.name}
-        subtitle="Metal yüzeylerin korunması ve estetik kazanması için elektrostatik toz boya alanında hizmet veriyoruz. Kalite, süreklilik ve müşteri memnuniyetini esas alıyoruz."
+        subtitle="Metal imalattan dekoratif panolara, elektrostatik toz boyadan fırın boyaya — üretimin her aşamasını tek çatı altında yürütüyoruz. Kalite, süreklilik ve müşteri memnuniyetini esas alıyoruz."
       />
 
       {/* Intro + image */}
@@ -39,20 +39,21 @@ export default function Hakkimizda() {
             </Reveal>
             <Reveal delay={80}>
               <h2 className="display mt-4 text-[clamp(1.8rem,4.5vw,2.8rem)]">
-                Deneyim ve teknik altyapı bir arada
+                Üretim ve kaplama, tek elden
               </h2>
             </Reveal>
             <Reveal delay={140}>
               <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted sm:text-base">
                 <p>
-                  Günümüz endüstriyel üretiminde metal yüzeylerin korunması ve estetik bir görünüm
-                  kazanması için en etkili yöntem elektrostatik toz boyadır. En zorlu ortam koşullarına
-                  dahi direnç gösteren, korozyon önleyici ve çevre dostu kaplama çözümleri sunuyoruz.
+                  AHS Metal olarak kaynaklı çelik imalat, lazer kesim dekoratif panolar ve
+                  elektrostatik toz boyayı kendi atölye ve tesisimizde birleştiriyoruz. Bir parçayı
+                  tasarımından üretimine, boyasından teslimatına kadar tek elden takip ederiz.
                 </p>
                 <p>
                   Sahip olduğumuz teknik altyapı, deneyimli kadro ve titiz kalite kontrol
-                  süreçlerimiz sayesinde her projede yüksek standartları garanti ediyoruz. Küçük
-                  parçalardan büyük profillere kadar geniş bir yelpazede üretim yapıyoruz.
+                  süreçlerimiz sayesinde her projede yüksek standartları garanti ediyoruz. En zorlu
+                  ortam koşullarına dahi direnç gösteren, korozyona dayanıklı ve uzun ömürlü çözümler
+                  sunuyoruz.
                 </p>
               </div>
             </Reveal>

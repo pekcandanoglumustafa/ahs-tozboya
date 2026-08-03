@@ -18,7 +18,8 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
-              Metal yüzeyler için dayanıklı, çevre dostu ve kusursuz elektrostatik toz boya çözümleri.
+              Kaynaklı metal imalat, dekoratif panolar ve elektrostatik toz boya — tasarımdan
+              teslimata, tek çatı altında.
             </p>
           </div>
 
