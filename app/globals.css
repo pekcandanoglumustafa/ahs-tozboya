@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --edge: rgba(140, 144, 153, 0.16);
+  --edge-strong: rgba(140, 144, 153, 0.32);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  background-color: theme('colors.ink');
+  color: theme('colors.chalk');
+  font-family: theme('fontFamily.body');
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Selection */
+::selection {
+  background: theme('colors.spark');
+  color: #fff;
+}
+
+/* Focus visibility (accessibility floor) */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid theme('colors.spark');
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-container px-5 sm:px-8;
+  }
+
+  /* Technical eyebrow label */
+  .eyebrow {
+    @apply font-mono text-[0.7rem] uppercase tracking-[0.28em] text-spark;
+  }
+
+  .eyebrow-steel {
+    @apply font-mono text-[0.7rem] uppercase tracking-[0.28em] text-steel;
+  }
+
+  /* Big display heading */
+  .display {
+    @apply font-display font-extrabold uppercase leading-[0.95] tracking-[-0.01em];
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-spark px-6 py-3.5 font-mono text-[0.78rem] font-medium uppercase tracking-[0.14em] text-white transition-colors hover:bg-[#ff6f3d];
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 border border-[var(--edge-strong)] px-6 py-3.5 font-mono text-[0.78rem] font-medium uppercase tracking-[0.14em] text-chalk transition-colors hover:border-spark hover:text-spark;
+  }
+
+  /* Hairline divider */
+  .hairline {
+    @apply border-t border-[var(--edge)];
+  }
+}
+
+/* RAL color strip swatches (decorative motif) */
+.ral-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+}
