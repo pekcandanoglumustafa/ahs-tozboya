@@ -7,7 +7,7 @@ import { site, waLink } from "@/lib/site";
 export const metadata = {
   title: "Hakkımızda",
   description:
-    "AHS Metal — kaynaklı metal imalat, dekoratif pano ve elektrostatik toz boya. Deneyimli kadro, teknik altyapı ve titiz kalite kontrol.",
+    "AHS Metal — mobilya üretimi, metal imalat, elektrostatik toz boyama ve ahşap desen transferi. Deneyimli kadro, teknik altyapı ve titiz kalite kontrol.",
 };
 
 export default function Hakkimizda() {
@@ -16,7 +16,7 @@ export default function Hakkimizda() {
       <PageHero
         eyebrow="Hakkımızda"
         title={site.name}
-        subtitle="Metal imalattan dekoratif panolara, elektrostatik toz boyadan fırın boyaya — üretimin her aşamasını tek çatı altında yürütüyoruz. Kalite, süreklilik ve müşteri memnuniyetini esas alıyoruz."
+        subtitle="Mobilya üretiminden metal imalata, elektrostatik toz boyamadan ahşap desen transferine — üretimin her aşamasını tek çatı altında yürütüyoruz. Kalite, süreklilik ve müşteri memnuniyetini esas alıyoruz."
       />
 
       {/* Intro + image */}
@@ -45,9 +45,10 @@ export default function Hakkimizda() {
             <Reveal delay={140}>
               <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted sm:text-base">
                 <p>
-                  AHS Metal olarak kaynaklı çelik imalat, lazer kesim dekoratif panolar ve
-                  elektrostatik toz boyayı kendi atölye ve tesisimizde birleştiriyoruz. Bir parçayı
-                  tasarımından üretimine, boyasından teslimatına kadar tek elden takip ederiz.
+                  AHS Metal olarak mobilya üretimi, kaynaklı çelik imalat, lazer kesim dekoratif
+                  panolar, elektrostatik toz boyama ve ahşap desen transferini kendi atölye ve
+                  tesisimizde birleştiriyoruz. Bir ürünü tasarımından üretimine, boyasından
+                  teslimatına kadar tek elden takip ederiz.
                 </p>
                 <p>
                   Sahip olduğumuz teknik altyapı, deneyimli kadro ve titiz kalite kontrol
@@ -79,8 +80,8 @@ export default function Hakkimizda() {
               { t: "Hızlı & Ekonomik", d: "Verimli süreçlerle rekabetçi fiyat ve zamanında teslimat." },
             ].map((v, i) => (
               <Reveal key={i} delay={i * 80}>
-                <div className="h-full bg-ink p-8">
-                  <span className="font-mono text-2xl font-medium text-spark">{String(i + 1).padStart(2, "0")}</span>
+                <div className="h-full bg-white p-8">
+                  <span className="font-mono text-2xl font-medium text-gold-grad">{String(i + 1).padStart(2, "0")}</span>
                   <h3 className="mt-4 font-display text-xl font-bold uppercase tracking-tight text-chalk">{v.t}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-muted">{v.d}</p>
                 </div>
@@ -95,8 +96,8 @@ export default function Hakkimizda() {
         <div className="grid grid-cols-2 gap-px overflow-hidden border border-[var(--edge)] bg-[var(--edge)] md:grid-cols-4">
           {site.stats.map((s, i) => (
             <Reveal key={i} delay={i * 60}>
-              <div className="bg-ink px-6 py-10 text-center">
-                <div className="font-display text-4xl font-extrabold text-chalk">{s.value}</div>
+              <div className="bg-white px-6 py-10 text-center">
+                <div className="font-display text-4xl font-extrabold text-gold-grad">{s.value}</div>
                 <div className="mt-2 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-steel">{s.label}</div>
               </div>
             </Reveal>

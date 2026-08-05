@@ -8,7 +8,7 @@ import { services, waLink } from "@/lib/site";
 export const metadata = {
   title: "Hizmetler",
   description:
-    "Metal imalat, dekoratif pano & lazer kesim, elektrostatik toz boya ve fırın boya. AHS Metal ile uçtan uca üretim ve kaplama hizmetleri.",
+    "Mobilya üretimi, metal imalat, lazer kesim dekoratif pano, elektrostatik toz boyama ve ahşap desen transferi. AHS Metal ile uçtan uca üretim ve kaplama.",
 };
 
 export default function Hizmetler() {
@@ -17,7 +17,7 @@ export default function Hizmetler() {
       <PageHero
         eyebrow="Hizmetler"
         title="Üretim & kaplama çözümleri"
-        subtitle="Kaynaklı metal imalattan dekoratif panolara, elektrostatik toz boyadan fırın boyaya kadar; ihtiyacınız olan tüm süreci tek çatı altında sunuyoruz."
+        subtitle="Mobilya üretiminden metal imalata, elektrostatik toz boyamadan ahşap desen transferine kadar ihtiyacınız olan tüm süreci tek çatı altında sunuyoruz."
       />
 
       <section className="container-x py-20 sm:py-28">
@@ -29,7 +29,7 @@ export default function Hizmetler() {
                 className="grid scroll-mt-24 overflow-hidden border border-[var(--edge)] bg-panel lg:grid-cols-2"
               >
                 {/* Image — alternate side on desktop */}
-                <div className={`relative aspect-[16/10] bg-ink lg:aspect-auto lg:min-h-[360px] ${i % 2 === 1 ? "lg:order-2" : ""}`}>
+                <div className={`relative aspect-[16/10] bg-panel lg:aspect-auto lg:min-h-[380px] ${i % 2 === 1 ? "lg:order-2" : ""}`}>
                   <Image
                     src={s.image}
                     alt={s.title}
@@ -40,7 +40,7 @@ export default function Hizmetler() {
                 </div>
                 {/* Text */}
                 <div className="flex flex-col justify-center p-8 sm:p-12">
-                  <span className="font-mono text-sm text-spark">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="font-mono text-sm text-gold-grad">{String(i + 1).padStart(2, "0")}</span>
                   <h2 className="mt-3 font-display text-2xl font-bold uppercase tracking-tight text-chalk sm:text-3xl">
                     {s.title}
                   </h2>
@@ -48,7 +48,7 @@ export default function Hizmetler() {
                   <ul className="mt-6 space-y-2.5">
                     {s.points.map((p) => (
                       <li key={p} className="flex items-start gap-3 text-sm text-chalk">
-                        <span className="mt-1.5 h-1.5 w-1.5 flex-none bg-spark" />
+                        <span className="mt-1.5 h-1.5 w-1.5 flex-none" style={{ background: "var(--gold-grad)" }} />
                         {p}
                       </li>
                     ))}
@@ -86,7 +86,7 @@ export default function Hizmetler() {
       <section className="container-x py-20 text-center">
         <Reveal>
           <h2 className="display mx-auto max-w-2xl text-[clamp(1.8rem,5vw,3rem)]">
-            Parçanız için <span className="text-spark">fiyat alın</span>
+            Parçanız için <span className="text-gold-grad">fiyat alın</span>
           </h2>
         </Reveal>
         <Reveal delay={100}>

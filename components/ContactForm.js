@@ -22,7 +22,7 @@ export default function ContactForm() {
   };
 
   const field =
-    "w-full border border-[var(--edge-strong)] bg-ink px-4 py-3 text-sm text-chalk placeholder:text-steel focus:border-spark focus:outline-none transition-colors";
+    "w-full border border-[var(--edge-strong)] bg-white px-4 py-3 text-sm text-chalk placeholder:text-steel focus:border-spark focus:outline-none transition-colors";
 
   return (
     <form onSubmit={submit} className="space-y-4">

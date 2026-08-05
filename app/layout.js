@@ -33,8 +33,10 @@ export const metadata = {
     template: `%s · ${site.name}`,
   },
   description:
-    "AHS Metal — kaynaklı metal imalat, lazer kesim dekoratif panolar ve elektrostatik toz boya. Tasarımdan teslimata, korozyona dayanıklı ve uzun ömürlü metal çözümleri.",
+    "AHS Metal — mobilya üretimi, metal imalat, elektrostatik toz boyama ve ahşap desen transferi. Tasarımdan teslimata, dayanıklı ve uzun ömürlü çözümler.",
   keywords: [
+    "mobilya üretim",
+    "ahşap desen transfer",
     "metal imalat",
     "dekoratif pano",
     "lazer kesim",
@@ -47,7 +49,7 @@ export const metadata = {
   openGraph: {
     title: `${site.name} · ${site.tagline}`,
     description:
-      "Kaynaklı metal imalat, dekoratif panolar ve elektrostatik toz boya — tek çatı altında.",
+      "Mobilya üretimi, metal imalat, elektrostatik toz boyama ve ahşap desen transferi — tek çatı altında.",
     type: "website",
     locale: "tr_TR",
   },

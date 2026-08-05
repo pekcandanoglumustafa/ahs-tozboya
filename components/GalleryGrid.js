@@ -39,10 +39,11 @@ export default function GalleryGrid() {
           <button
             key={c}
             onClick={() => setFilter(c)}
+            style={filter === c ? { background: "var(--gold-grad)" } : undefined}
             className={`border px-4 py-2 font-mono text-[0.68rem] uppercase tracking-[0.14em] transition-colors ${
               filter === c
-                ? "border-spark bg-spark text-white"
-                : "border-[var(--edge-strong)] text-muted hover:border-spark hover:text-chalk"
+                ? "border-transparent text-white"
+                : "border-[var(--edge-strong)] bg-white text-muted hover:border-spark hover:text-chalk"
             }`}
           >
             {c}
@@ -66,8 +67,8 @@ export default function GalleryGrid() {
               sizes="(max-width: 768px) 50vw, 33vw"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-ink/0 transition-colors group-hover:bg-ink/20" />
-            <span className="absolute bottom-3 left-3 bg-ink/80 px-2.5 py-1 font-mono text-[0.58rem] uppercase tracking-[0.14em] text-chalk">
+            <div className="absolute inset-0 bg-chalk/0 transition-colors group-hover:bg-chalk/10" />
+            <span className="absolute bottom-3 left-3 bg-white/92 px-2.5 py-1 font-mono text-[0.58rem] uppercase tracking-[0.14em] text-chalk">
               {g.cat}
             </span>
           </button>
@@ -77,14 +78,14 @@ export default function GalleryGrid() {
       {/* Lightbox */}
       {active !== null && items[active] && (
         <div
-          className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/95 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-chalk/92 p-4 backdrop-blur-sm"
           onClick={close}
           role="dialog"
           aria-modal="true"
         >
           <button
             onClick={close}
-            className="absolute right-5 top-5 flex h-11 w-11 items-center justify-center text-chalk transition-colors hover:text-spark"
+            className="absolute right-5 top-5 flex h-11 w-11 items-center justify-center text-white transition-colors hover:text-goldlight"
             aria-label="Kapat"
           >
             <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.6">
@@ -94,7 +95,7 @@ export default function GalleryGrid() {
 
           <button
             onClick={(e) => { e.stopPropagation(); prev(); }}
-            className="absolute left-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center text-chalk transition-colors hover:text-spark sm:left-6"
+            className="absolute left-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center text-white transition-colors hover:text-goldlight sm:left-6"
             aria-label="Önceki"
           >
             <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M15 6l-6 6 6 6" /></svg>
@@ -104,14 +105,14 @@ export default function GalleryGrid() {
             <div className="relative mx-auto aspect-[4/3] w-full">
               <Image src={items[active].src} alt={items[active].alt} fill sizes="90vw" className="object-contain" />
             </div>
-            <p className="mt-4 text-center font-mono text-[0.7rem] uppercase tracking-[0.14em] text-steel">
+            <p className="mt-4 text-center font-mono text-[0.7rem] uppercase tracking-[0.14em] text-white/70">
               {items[active].cat} · {active + 1} / {items.length}
             </p>
           </div>
 
           <button
             onClick={(e) => { e.stopPropagation(); next(); }}
-            className="absolute right-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center text-chalk transition-colors hover:text-spark sm:right-6"
+            className="absolute right-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center text-white transition-colors hover:text-goldlight sm:right-6"
             aria-label="Sonraki"
           >
             <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M9 6l6 6-6 6" /></svg>

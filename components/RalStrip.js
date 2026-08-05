@@ -19,7 +19,7 @@ export default function RalStrip({ withLabels = false }) {
         {swatches.map((s) => (
           <div key={s.code} className="group relative aspect-square" style={{ backgroundColor: s.hex }}>
             {withLabels && (
-              <span className="absolute inset-x-0 bottom-1 text-center font-mono text-[0.55rem] text-white/70 mix-blend-difference">
+              <span className="absolute inset-x-0 bottom-1 text-center font-mono text-[0.55rem] text-white/80 mix-blend-difference">
                 {s.code}
               </span>
             )}

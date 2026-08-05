@@ -8,14 +8,16 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#141417',
-        panel: '#1C1C21',
-        panel2: '#24242B',
-        steel: '#8C9099',
-        chalk: '#ECEAE4',
-        muted: '#9A9AA3',
-        spark: '#FF5A1F',
-        sparkdim: '#B63C13',
+        ink: '#FFFFFF',
+        panel: '#FAF8F4',
+        panel2: '#F2EEE6',
+        steel: '#8A8378',
+        chalk: '#1A1712',
+        muted: '#6B6459',
+        spark: '#B08D3F',
+        sparkdim: '#8A6E2F',
+        gold: '#C9A227',
+        goldlight: '#E3C874',
       },
       fontFamily: {
         display: ['var(--font-archivo)', 'system-ui', 'sans-serif'],

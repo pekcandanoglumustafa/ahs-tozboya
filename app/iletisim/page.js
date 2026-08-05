@@ -46,7 +46,7 @@ export default function Iletisim() {
             <div className="mt-6 grid gap-px overflow-hidden border border-[var(--edge)] bg-[var(--edge)] sm:grid-cols-2">
               {cards.map((c, i) => {
                 const inner = (
-                  <div className="h-full bg-ink p-6">
+                  <div className="h-full bg-white p-6">
                     <span className="flex h-10 w-10 items-center justify-center bg-panel text-spark">{c.icon}</span>
                     <div className="mt-4 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-steel">{c.label}</div>
                     <div className="mt-1 text-sm text-chalk">{c.value}</div>

@@ -10,6 +10,9 @@ export default function PageHero({ eyebrow, title, subtitle }) {
         <Reveal delay={80}>
           <h1 className="display mt-4 text-[clamp(2.4rem,6.5vw,4.4rem)] text-chalk">{title}</h1>
         </Reveal>
+        <Reveal delay={120}>
+          <div className="gold-rule mt-6" />
+        </Reveal>
         {subtitle && (
           <Reveal delay={150}>
             <p className="mt-5 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">{subtitle}</p>
